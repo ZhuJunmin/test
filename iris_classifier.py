@@ -26,6 +26,7 @@ print("=== Iris鸢尾花AI分类器 ===")
 print("请输入4个特征值（用空格隔开）：")
 print("花萼长度(sepal length) 花萼宽度(sepal width) 花瓣长度(petal length) 花瓣宽度(petal width)")
 print("示例: 5.1 3.5 1.4 0.2")
+print(se)
 
 while True:
     try:
